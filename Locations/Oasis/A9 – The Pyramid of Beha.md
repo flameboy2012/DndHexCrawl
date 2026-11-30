@@ -67,6 +67,7 @@ Reached by the first door on the left in room 3.
 
 - **Encounter:** opening the golden sarcophagus wakes 4 [mummies](https://5e.tools/bestiary.html#mummy_mm) from the side coffins. They were dwarf guards of the pyramid and wear chain mail (AC 16). Add cats.
 - **Loot:** the golden sarcophagus holds an uncommon magic item of your choice.
+- goggles of night
 
 ### 7. The Vase Room
 > [!quote] Read Aloud
