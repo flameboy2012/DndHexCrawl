@@ -97,3 +97,21 @@
 | H4                   |        |
 
 ## Bushland
+[[Bushland Random Encounters]] (includes bushland travel: heat, water and getting lost)
+
+| Hex & Title                     | Biome Border                    | NPC                       | Dungeon | Wilderness | Notable (2× XP) |
+| ------------------------------- | ------------------------------- | ------------------------- | ------- | ---------- | --------------- |
+| [[G4 – The Frost Line]]         | Tundra (north)                  | —                         | —       | ✓          | —               |
+| [[I4 – Kelligan's Hideout]]     | Tundra (north)                  | Jed Kelligan (wight)      | —       | —          | —               |
+| [[F5 – The Flood Flats]]        | River (west), Tundra (north)    | —                         | —       | ✓          | —               |
+| [[G5 – The Burnt Station]]      | —                               | —                         | —       | —          | —               |
+| [[H5 – Baram's Fall]]           | —                               | —                         | —       | —          | ✓               |
+| [[I5 – The Obsidian Delve]]     | —                               | Chief Snikkit (kobold)    | ✓       | —          | ✓               |
+| [[F6 – The Old Granaries]]      | River (west)                    | —                         | —       | —          | —               |
+| [[G6 – The Termite Spires]]     | Swamp (south)                   | —                         | —       | ✓          | —               |
+| [[H6 – Teki's Rock]]            | —                               | Teki (giant snake)        | —       | —          | —               |
+| [[I6 – The Redwall Gorge]]      | —                               | —                         | —       | ✓          | —               |
+| [[H7 – The Shimmering Pan]]     | Swamp (west), Jungle (south)    | —                         | —       | ✓          | —               |
+| [[I7 – Drongo's Tower]]         | Jungle (south)                  | [[Drongo]], Roo-pert      | —       | —          | ✓               |
+
+*Red outback scrub, burned out of Beha's farmland by Baram's red dragons during the siege of Qahessra. Baram himself fell to earth at H5. Columns F–H are open scrub; column I is mesa country. **Column J (J2–J9) is impassable:** sheer ranges, containment only, no notes and no XP. Lady Dice's only agents here are the undead Kelligan Gang (I4).*

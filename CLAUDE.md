@@ -25,7 +25,7 @@ For full details, read `NPCS/Beha.md`, `NPCS/Lady Dice.md`, `NPCS/Factions.md`, 
 | Path | Contents |
 | ---- | -------- |
 | `Locations Key.md` | Master index: hex map image, and a table per region linking every hex note with NPC / dungeon / wilderness flags. Update it when adding a hex note. |
-| `Locations/<Region>/` | One note per hex. Regions: `Forrest`, `Grassland`, `Oasis`, `Swamp`, `Mountain` (Mountain = Tundra). Images for a region sit alongside its notes. |
+| `Locations/<Region>/` | One note per hex. Regions: `Forrest`, `Grassland`, `Oasis`, `Swamp`, `Bushland`, `Mountain` (Mountain = Tundra). Images for a region sit alongside its notes. |
 | `NPCS/` | NPC and faction notes. `Factions.md` is the faction overview. Images in `NPCS/Images/`. |
 | `Items/` | Artifacts and notable magic items. |
 | `Questions/` | Worldbuilding question files the DM answers (see Workflow). |
@@ -35,7 +35,7 @@ For full details, read `NPCS/Beha.md`, `NPCS/Lady Dice.md`, `NPCS/Factions.md`, 
 | `TODO.md` | DM's to-do list of regions and content still to build. |
 | `Hex Map.png` | The world map. |
 
-Bushland and Jungle have no notes yet.
+Jungle has no notes yet. Column J (J1–J9) is impassable ranges: containment only, no notes and no XP.
 
 ## Conventions
 

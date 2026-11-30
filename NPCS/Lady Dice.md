@@ -49,11 +49,13 @@ None of the other servants know her true goal. If they find out, infighting brea
 
 She has no living agents in the southern regions.
 
+- **The Kelligan Gang — Bushland scouts.** Undead bushrangers led by Jed Kelligan, a wight in home-made iron armour. They died in a bushfire a century ago; she found their graves and raised them recently. They watch the Bushland and Drongo's tower for her. See [[I4 – Kelligan's Hideout]]. She is looking to expand her domain south, and the frost line is creeping into the bush ([[G4 – The Frost Line]]).
+
 ## Relations
 - **[[Queen Nellye]]** — Indifferent. Respects the power of the fey, but doesn't trust them.
 - **Lady Hallowstride** — Aware of her, and careful not to be seen encroaching. Hallowstride mocks Dice's quest to be human again as foolish.
 - **[[Captain Szolsassih]]** — Unaware of the pirates.
-- **Drongo** — An annoying wizard trying to thwart her because she is an "evil lich". Currently a massive pain to her.
+- **[[Drongo]]** — An annoying wizard trying to thwart her because she is an "evil lich". Currently a massive pain to her. A fellow diviner and her equal: each sees the other's moves coming, so a direct fight would destroy them both. She knows where his tower is but won't attack it. Both are looking for something to tip the balance.
 - **Baram** — An old god past his time, better forgotten.
 - **[[Jiaolong]]** — Another pain: he blocks travel across the river. The sooner he's removed, the better.
 
