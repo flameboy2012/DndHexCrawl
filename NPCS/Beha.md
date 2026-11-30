@@ -2,7 +2,7 @@ _Yuan-ti Wizard King / Would-be God / Main Antagonist (dormant)_
 
 ## History
 
-Over two thousand years ago, Beha was a yuan-ti wizard who ruled the entire region the party now explores. Back then the whole land was sandy oasis. His personal mark is a **serpent devouring its own tail**, and fragments of his kingdom are scattered throughout the region (see [[#Hints of the Kingdom]]).
+Over two thousand years ago, Beha was a yuan-ti wizard who ruled the entire region the party now explores. Back then the whole land was sandy oasis. His personal mark is a **serpent devouring its own tail**, copied from Teki, the great snake of the Bushland, who sleeps coiled that way on his rock ([[H6 – Teki's Rock]]). Beha tried and failed to bind Teki, who still hates him. Fragments of his kingdom are scattered throughout the region (see [[#Hints of the Kingdom]]).
 
 Beha was so powerful he sought to become a god. His plan was to **slay a god and steal their power**. His target was [[Queen Nellye]], the Sidhe Queen and nature god.
 
@@ -38,6 +38,7 @@ Places where Beha's kingdom shows through:
 - [[F8 - Tomb of Beha]] — his sealed corpse, in a barrow dug into the ruins of his palace
 - **Qahessra**, his capital, now the swamp (E7–G9). The name is lost; only a few know it (the fragment, ghosts of the city, the painted antechamber in [[E9 – The City of the Dead]]). Its quay, bazaar, necropolis and north gate still show through the rot.
 - [[F7 – The Wyrm's Ribcage]] — the bones of Ysvarra the Black, one of Baram's dragons, slain by Beha over his palace
+- **The Bushland** was Beha's farmland, burned by Baram's red dragons during the siege to starve Qahessra ([[F6 – The Old Granaries]]). Baram himself fell from the heavens at [[H5 – Baram's Fall]]. The rod's obsidian was cut at [[I5 – The Obsidian Delve]].
 - [[D2 – The Sunken Vault]] — a northern expedition outpost with yuan-ti journal
 - [[I2 - Castle Dice]] — built atop the ruins of a temple to Beha; snake motifs throughout
 

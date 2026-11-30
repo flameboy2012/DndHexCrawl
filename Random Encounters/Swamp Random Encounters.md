@@ -7,7 +7,7 @@ Swamp region (E7–G9). Mid tier, party level 4–6. Encounters marked **(Rod)**
 - **Drinking water.** All surface water is tainted. Only rainwater, the river above [[E7 – The Rotting Quay]], and the grove pool at D8 are safe.
 
 ## The Serpent Road
-Beha's old processional road: a raised stone causeway, its gaps patched long ago with boardwalk by traders and trappers, now overgrown and sinking. It runs from the Oasis dunes ([[C8 – The Dune Wastes]]) through [[D8 – The Lantern Grove|D8]], [[E8 – Temple of a Thousand Legs|E8]] and [[F8 - Tomb of Beha|F8]] (the palace hill), then out through [[G7 – The Gate of Heads]] into the Bushland.
+Beha's old processional road: a raised stone causeway, its gaps patched long ago with boardwalk by traders and trappers, now overgrown and sinking. It runs from the Oasis dunes ([[C8 – The Dune Wastes]]) through [[D8 – The Lantern Grove|D8]], [[E8 – Temple of a Thousand Legs|E8]] and [[F8 - Tomb of Beha|F8]] (the palace hill), then out through [[G7 – The Gate of Heads]] into the Bushland, where it fades out in the scrub ([[G6 – The Termite Spires]]).
 - **Pace.** ×1 on the road (4 hexes a day), instead of swamp pace.
 - **Collapses.** Each day on the road, roll a d6. On a 1, a section has collapsed: wade round it (lose 2 hours and risk swamp fever), or cross the rotten boardwalk (**DC 12 Dexterity save** each, or fall into sinking mud).
 - **Who uses it.** The Haddari, now and then, and the centipede cult, who hunt travellers on it. The map-sellers of [[C5 – Naywich]] send treasure-hunters down it.

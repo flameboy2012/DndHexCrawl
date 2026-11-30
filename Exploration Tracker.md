@@ -35,30 +35,29 @@
 
 ## 5. Bushland  *(Mid — L4–6)*
 
-| F    | G    | H    | I    | J    |
-| ---- | ---- | ---- | ---- | ---- |
-| —    | ☐ G4 | —    | ☐ I4 | ☐ J4 |
-| ☐ F5 | ☐ G5 | ☐ H5 | ☐ I5 | ☐ J5 |
-| ☐ F6 | ☐ G6 | ☐ H6 | ☐ I6 | ☐ J6 |
-| —    | —    | ☐ H7 | ☐ I7 | ☐ J7 |
-| —    | —    | —    | —    | ☐ J8 |
+| F    | G    | H    | I    |
+| ---- | ---- | ---- | ---- |
+| —    | ☐ G4 | —    | ☐ I4 |
+| ☐ F5 | ☐ G5 | ☐ H5 | ☐ I5 |
+| ☐ F6 | ☐ G6 | ☐ H6 | ☐ I6 |
+| —    | —    | ☐ H7 | ☐ I7 |
 
 ## 6. Jungle  *(Late — L7–9)*
 
-| H    | I    | J    |
-| ---- | ---- | ---- |
-| ☐ H8 | ☐ I8 | —    |
-| ☐ H9 | ☐ I9 | ☐ J9 |
+| H    | I    |
+| ---- | ---- |
+| ☐ H8 | ☐ I8 |
+| ☐ H9 | ☐ I9 |
 
 ## 7. Tundra  *(Late — L7–9)*
 
-| E    | F    | G    | H    | I    | J    |
-| ---- | ---- | ---- | ---- | ---- | ---- |
-| ◦ E1 | ◦ F1 | ◦ G1 | ◦ H1 | ◦ I1 | ◦ J1 |
-| ☐ E2 | ☐ F2 | ☐ G2 | ☐ H2 | ☐ I2 | ☐ J2 |
-| ☐ E3 | ☐ F3 | ☐ G3 | ☐ H3 | ☐ I3 | ☐ J3 |
-| —    | ☐ F4 | —    | ☐ H4 | —    | —    |
+| E    | F    | G    | H    | I    |
+| ---- | ---- | ---- | ---- | ---- |
+| ◦ E1 | ◦ F1 | ◦ G1 | ◦ H1 | ◦ I1 |
+| ☐ E2 | ☐ F2 | ☐ G2 | ☐ H2 | ☐ I2 |
+| ☐ E3 | ☐ F3 | ☐ G3 | ☐ H3 | ☐ I3 |
+| —    | ☐ F4 | —    | ☐ H4 | —    |
 
 ---
 
-*Open-sea hexes (D10–J10) are omitted — they're not explorable land.*
+*Open-sea hexes (D10–J10) are omitted — they're not explorable land. Column J (J1–J9) is impassable ranges and is omitted too.*

@@ -3,7 +3,7 @@ _Ruin / Biome Border / Causeway_
 > [!quote] Read Aloud
 > The causeway climbs out of the swamp onto firmer ground, where the trees are thinner and drier. Ahead, two massive stone towers stand on either side of the road, joined by an arch. The gate that hung in it is long gone. Twin minaret-like spires rise from the towers, one of them snapped off halfway up.
 >
-> Iron spikes line the top of the arch, and something hangs from each one. As you get closer, you can see they are heads: frog-like and bloated, some fresh, some just skulls. Beyond the gate, the road runs north, out of the swamp and into dry, open bushland.
+> Iron spikes line the top of the arch, and something hangs from each one. As you get closer, you can see they are heads: frog-like and bloated, some fresh, some just skulls. Beyond the gate, the road runs north, out of the swamp and into dry, open bushland. Far to the east, a thin, crooked tower stands against the sky.
 
 ## DM Notes
 The **north gate** of Qahessra. In Beha's day, the heads of traitors and failed servants were hung here as a warning. (Inspired by Cairo's Bab Zuweila.) The tradition survived the city: the lizardfolk of [[G8 – The Scaleback Warren]] hang the heads of bullywugs here to mark the edge of their hunting grounds. The heads are fresh, so the lizardfolk visit often.

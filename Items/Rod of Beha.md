@@ -17,7 +17,7 @@ The rod contains a fragment of [[Beha]]'s consciousness.
 - The fragment can **unpick the seals** on Beha's corpse in [[F8 - Tomb of Beha]]. Anyone wanting to open the tomb needs the rod.
 
 ## The "Staff" Rumour
-Rumours have twisted over two thousand years; nearly everyone searching for Beha's artifact believes it is a **staff**. Only Drongo the bush wizard has worked out it is a rod.
+Rumours have twisted over two thousand years; nearly everyone searching for Beha's artifact believes it is a **staff**. Only [[Drongo]] the bush wizard has worked out it is a rod. He also knows about the fragment, and refuses to touch the rod for fear it would corrupt him. He tells the party about the fragment only once he trusts them and they ask directly. The fragment goes quiet near him, then tries to turn the party against him once they've left.
 
 _Idea:_ a faction (pirates or Lady Hallowstride) could be carrying a fake staff they believe is the real thing — a red herring.
 

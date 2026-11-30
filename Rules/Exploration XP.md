@@ -40,8 +40,8 @@ Reward the party for **exploring the world**, not just for fighting. Each hex th
 The XP curve balloons at higher levels, so per-hex value scales up by tier or exploration would stop mattering late. Each tier's value is set so that discovering most of its hexes yields ≈ half the XP needed to climb that tier's level band (counting only scoring hexes — see *Containment hexes* below):
 
 - **Early** (L1→L4, gap ≈ 2,700): ~27 scoring hexes (Grassland 19 + Forest 8), 4 of them notable (C2, D2, D4, E5). At 40/hex with notables doubled ≈ 1,250.
-- **Mid** (L4→L7, gap ≈ 20,300): ~34 scoring hexes (Oasis 6 + Swamp 11 + Bushland 17). At 250/hex ≈ 10,000.
-- **Late** (L7→L9, gap ≈ 25,000): ~20 scoring hexes (Jungle 5 + Tundra 14 + D1). At 500/hex ≈ 13,000.
+- **Mid** (L4→L7, gap ≈ 20,300): ~29 scoring hexes (Oasis 6 + Swamp 11 + Bushland 12), 7 of them notable (A9, F7, E8, F8, H5, I5, I7). At 250/hex with notables doubled ≈ 9,000.
+- **Late** (L7→L9, gap ≈ 25,000): ~17 scoring hexes (Jungle 4 + Tundra 12 + D1). At 500/hex ≈ 11,000.
 
 A party that explores thoroughly will reach **level 8–9 by the endgame biomes** off exploration plus the combat and quests already baked into each location.
 
@@ -50,4 +50,5 @@ A party that explores thoroughly will reach **level 8–9 by the endgame biomes*
 The **top row (row 1)** and the **bottom row (A10–C10, plus the open-sea hexes)** exist mainly to keep the party in bounds, not to be explored. They grant **no exploration XP** and are excluded from the pacing math above.
 
 - **Excluded:** A1, B1, C1 (Forest); E1, F1, G1, H1, I1, J1 (Tundra); A10, B10, C10 (Oasis coast) and all open sea.
+- **Column J (J1–J9)** is impassable ranges along the east edge of the map. No notes, no XP.
 - **Exception:** **D1** is a deliberate high-level encounter (a dragon's lair). Although it sits in the Forest, it scores at the **Late-tier notable value (1,000 XP)** and counts toward the Late tier — rewarding the party for the challenge, not the map position.
